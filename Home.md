@@ -1,10 +1,9 @@
-Welcome to the plugins wiki!
 # 插件目录
 
 * * *
 ## 必备
 
-- **jquery.1.12.1.min：**兼容IE6，IE7，IE8
+- **jquery.1.12.1.min**兼容IE6，IE7，IE8
 
 - **html5shiv：** 使IE6，IE7，IE8浏览器兼容Html5标签。**[理解和使用html5shiv](http://blog.csdn.net/supervsky/article/details/52154072)**
 
